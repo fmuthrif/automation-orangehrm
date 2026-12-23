@@ -7,9 +7,7 @@ import org.junit.runner.RunWith;
 @RunWith(Cucumber.class)
 @CucumberOptions(
         features = "src/test/resources/feature",
-        glue = "step",
-//        plugin = "me.jvt.cucumber.report.PrettyReports:target/cucumber",
-        tags = "@Test"
+        glue = "step"
 )
 public class runAll {
 

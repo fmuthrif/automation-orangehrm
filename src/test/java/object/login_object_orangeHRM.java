@@ -18,6 +18,6 @@ public class login_object_orangeHRM {
     By imgAccount = By.xpath("//*[@class='oxd-userdropdown-tab']");
     public By getImgAccount(){ return imgAccount; }
 
-    By txtLogout = By.xpath("//a[@href='https://opensource-demo.orangehrmlive.com/web/index.php/auth/logout']");
+    By txtLogout = By.xpath("//a[contains(@href,'/auth/logout')]");
     public By getTxtLogout(){ return txtLogout; }
 }
