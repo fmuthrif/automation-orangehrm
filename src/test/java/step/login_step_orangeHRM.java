@@ -20,15 +20,15 @@ public class login_step_orangeHRM extends env {
     }
     @When("User input username")
     public void user_input_username() {
-        driver.findElement(elementLogin.getTxtUsername()).sendKeys("Admin");
+        wait.until(ExpectedConditions.elementToBeClickable(elementLogin.getTxtUsername())).sendKeys("Admin");
     }
     @And("User input password")
     public void user_input_password() {
-        driver.findElement(elementLogin.getTxtPassword()).sendKeys("admin123");
+        wait.until(ExpectedConditions.elementToBeClickable(elementLogin.getTxtPassword())).sendKeys("admin123");
     }
     @And("User click login")
     public void user_click_login() {
-        driver.findElement(elementLogin.getBtnLogin()).click();
+        wait.until(ExpectedConditions.elementToBeClickable(elementLogin.getBtnLogin())).click();
     }
     @Then("user redirect to dashboard page")
     public void user_redirect_to_dashboard_page() {
